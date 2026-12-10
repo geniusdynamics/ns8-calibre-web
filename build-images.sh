@@ -18,8 +18,7 @@ reponame="calibre-web"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=lscr.io/linuxserver/calibre-web
-calibre_version=0.6.25
-
+calibre_version=0.6.27
 # Create a new empty container image
 container=$(buildah from scratch)
 
